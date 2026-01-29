@@ -1,0 +1,15 @@
+C:\Users\NM\Desktop\programing fundamental\atm machine\atm machine\bin\Debug\atm machine.exe.config
+C:\Users\NM\Desktop\programing fundamental\atm machine\atm machine\bin\Debug\atm machine.exe
+C:\Users\NM\Desktop\programing fundamental\atm machine\atm machine\bin\Debug\atm machine.pdb
+C:\Users\NM\Desktop\programing fundamental\atm machine\atm machine\obj\Debug\atm machine.csproj.AssemblyReference.cache
+C:\Users\NM\Desktop\programing fundamental\atm machine\atm machine\obj\Debug\atm machine.csproj.SuggestedBindingRedirects.cache
+C:\Users\NM\Desktop\programing fundamental\atm machine\atm machine\obj\Debug\atm machine.csproj.CoreCompileInputs.cache
+C:\Users\NM\Desktop\programing fundamental\atm machine\atm machine\obj\Debug\atm machine.exe
+C:\Users\NM\Desktop\programing fundamental\atm machine\atm machine\obj\Debug\atm machine.pdb
+D:\COMPLETE\UNIVERSITY WORK\SPRING 2022 (1ST SEMESTER)\PF\PF PROJECT\ATM MACHINE\atm machine\bin\Debug\atm machine.exe.config
+D:\COMPLETE\UNIVERSITY WORK\SPRING 2022 (1ST SEMESTER)\PF\PF PROJECT\ATM MACHINE\atm machine\bin\Debug\atm machine.exe
+D:\COMPLETE\UNIVERSITY WORK\SPRING 2022 (1ST SEMESTER)\PF\PF PROJECT\ATM MACHINE\atm machine\bin\Debug\atm machine.pdb
+D:\COMPLETE\UNIVERSITY WORK\SPRING 2022 (1ST SEMESTER)\PF\PF PROJECT\ATM MACHINE\atm machine\obj\Debug\atm machine.csproj.AssemblyReference.cache
+D:\COMPLETE\UNIVERSITY WORK\SPRING 2022 (1ST SEMESTER)\PF\PF PROJECT\ATM MACHINE\atm machine\obj\Debug\atm machine.csproj.CoreCompileInputs.cache
+D:\COMPLETE\UNIVERSITY WORK\SPRING 2022 (1ST SEMESTER)\PF\PF PROJECT\ATM MACHINE\atm machine\obj\Debug\atm machine.exe
+D:\COMPLETE\UNIVERSITY WORK\SPRING 2022 (1ST SEMESTER)\PF\PF PROJECT\ATM MACHINE\atm machine\obj\Debug\atm machine.pdb
